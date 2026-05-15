@@ -1,0 +1,61 @@
+MICHAEL RODRIGUEZ
+Software Engineer
+michael.rodriguez@email.com | (555) 987-6543
+Portfolio: michaelr.dev | GitHub: github.com/mrodriguez
+
+SUMMARY
+Software Engineer with 4 years of experience in full-stack web development. Proficient in JavaScript, 
+Python, and modern web frameworks. Passionate about building clean, efficient code and learning new technologies.
+
+SKILLS
+Programming Languages: JavaScript, Python, Java, HTML, CSS
+Frontend Technologies: React, Angular, Bootstrap, jQuery
+Backend: Node.js, Express, Django, REST APIs
+Databases: MySQL, MongoDB
+Tools & Platforms: Git, GitHub, VS Code, Postman, Heroku
+Other: Agile, Scrum, Unit Testing, Responsive Design
+
+WORK EXPERIENCE
+
+Software Engineer | WebSolutions Inc | Denver, CO | 2021 - Present
+• Develop and maintain web applications using React and Node.js
+• Create RESTful APIs for mobile and web clients
+• Work with cross-functional teams in Agile environment
+• Write unit tests and participate in code reviews
+• Optimize database queries for improved performance
+
+Junior Software Developer | Digital Innovations | Boulder, CO | 2020 - 2021
+• Built responsive websites using React and Bootstrap
+• Developed backend services with Django and Python
+• Integrated third-party APIs for payment processing
+• Participated in daily stand-ups and sprint planning
+• Fixed bugs and implemented new features based on user feedback
+
+Software Development Intern | TechStart | Remote | 2019 - 2020
+• Assisted in developing web applications using JavaScript and Python
+• Created documentation for API endpoints
+• Participated in team meetings and brainstorming sessions
+• Learned version control with Git and GitHub
+
+EDUCATION
+
+Bachelor of Science in Computer Science | University of Colorado | 2019
+• GPA: 3.5/4.0
+• Relevant Coursework: Data Structures, Algorithms, Web Development, Database Systems
+
+PROJECTS
+
+E-commerce Platform
+• Built full-stack e-commerce site using MERN stack (MongoDB, Express, React, Node.js)
+• Implemented user authentication and payment gateway integration
+• Deployed on Heroku with continuous deployment
+
+Task Management App
+• Created task tracking application with React frontend and Django backend
+• Features include user registration, task assignment, and deadline notifications
+• Used MySQL database for data persistence
+
+ADDITIONAL INFORMATION
+• Active contributor to open-source projects
+• Regular attendee at local tech meetups and hackathons
+• Completed online courses in cloud computing and DevOps basics

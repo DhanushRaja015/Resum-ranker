@@ -1,0 +1,77 @@
+JENNIFER WONG
+Data Scientist & Machine Learning Engineer
+jen.wong@email.com | (555) 246-8135
+LinkedIn: linkedin.com/in/jenniferwong
+
+PROFILE
+Data Scientist with 7+ years of experience in machine learning, statistical modeling, and data analysis. 
+Expert in Python, scikit-learn, TensorFlow, and PyTorch. Strong background in NLP and computer vision. 
+Some experience with web development and API integration.
+
+TECHNICAL EXPERTISE
+Languages: Python, R, SQL, MATLAB, (basic JavaScript)
+ML/AI: scikit-learn, TensorFlow, PyTorch, Keras, XGBoost, LightGBM
+NLP: NLTK, spaCy, Hugging Face Transformers, BERT, GPT
+Data Tools: Pandas, NumPy, SciPy, Matplotlib, Seaborn, Plotly
+Big Data: Spark, Hadoop, Hive
+Databases: PostgreSQL, MySQL, MongoDB
+Cloud: AWS (SageMaker, EC2, S3), Google Cloud Platform
+Development: Jupyter, Git, Docker, Flask (basic), FastAPI (learning)
+
+EXPERIENCE
+
+Senior Data Scientist | AI Research Lab | Boston, MA | 2020 - Present
+• Lead machine learning projects for NLP and predictive modeling
+• Developed sentiment analysis models using BERT and transformers achieving 94% accuracy
+• Built recommendation engine using collaborative filtering and deep learning
+• Deployed ML models to production using Docker and AWS SageMaker
+• Collaborated with engineering team to integrate models via REST APIs
+• Published 3 research papers on deep learning applications
+
+Machine Learning Engineer | DataCorp Analytics | New York, NY | 2018 - 2020
+• Created predictive models using scikit-learn, XGBoost, and neural networks
+• Developed computer vision solutions using TensorFlow and PyTorch
+• Built data pipelines for processing large-scale datasets (10M+ records)
+• Implemented A/B testing framework for model performance evaluation
+• Worked with PostgreSQL and MongoDB databases
+• Created basic Flask APIs for model serving
+
+Data Analyst | FinTech Solutions | Chicago, IL | 2016 - 2018
+• Performed statistical analysis and data visualization using Python and R
+• Built dashboards using Tableau and Matplotlib
+• Developed SQL queries for data extraction and reporting
+• Collaborated with business stakeholders to define KPIs
+• Created automated reports using Python scripts
+
+EDUCATION
+
+Ph.D. in Computer Science (Machine Learning) | MIT | 2016
+• Dissertation: "Advanced Natural Language Processing Using Deep Neural Networks"
+• Focus: NLP, Deep Learning, Neural Machine Translation
+
+M.S. in Statistics | University of Chicago | 2012
+
+B.S. in Mathematics | UCLA | 2010
+
+SELECTED PROJECTS
+
+Medical Diagnosis AI System
+• Developed deep learning model for medical image classification using PyTorch
+• Achieved 96% accuracy on test dataset of 50K+ images
+• Deployed model using Docker containers
+
+Twitter Sentiment Analysis Pipeline
+• Built end-to-end NLP pipeline using Hugging Face Transformers
+• Processed 1M+ tweets for real-time sentiment tracking
+• Created basic web interface using Flask (limited frontend experience)
+
+PUBLICATIONS & CERTIFICATIONS
+• "Deep Learning for Natural Language Understanding" - NeurIPS 2022
+• "Transformer Models in Production" - ICML 2021
+• AWS Certified Machine Learning - Specialty
+• TensorFlow Developer Professional Certificate
+• Deep Learning Specialization (Coursera - Andrew Ng)
+
+NOTES
+Strong in ML/AI and backend model development. Limited frontend experience with React/Vue. 
+Willing to learn modern web frameworks. More research-oriented than full-stack development.

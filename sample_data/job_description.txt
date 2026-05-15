@@ -1,0 +1,48 @@
+Senior Full Stack Developer - AI/ML Focus
+
+We are seeking an experienced Senior Full Stack Developer with a strong focus on AI/ML integration to join our innovative technology team. The ideal candidate will have expertise in both frontend and backend development, with a particular emphasis on building intelligent applications.
+
+Key Responsibilities:
+- Design and develop scalable web applications using modern frameworks (React, Angular, or Vue.js)
+- Build robust backend services using Python (FastAPI, Django, or Flask)
+- Integrate machine learning models and AI capabilities into production applications
+- Work with RESTful APIs and microservices architecture
+- Collaborate with data scientists to deploy ML models
+- Implement responsive UI/UX designs with modern CSS frameworks
+- Write clean, maintainable, and well-documented code
+- Participate in code reviews and mentor junior developers
+
+Required Skills:
+- 5+ years of professional software development experience
+- Strong proficiency in Python and JavaScript/TypeScript
+- Experience with React, Vue.js, or Angular
+- Backend framework experience (FastAPI, Django, Flask, or Express.js)
+- Knowledge of machine learning libraries (scikit-learn, TensorFlow, PyTorch)
+- Experience with SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Understanding of RESTful API design and microservices
+- Familiarity with cloud platforms (AWS, Azure, or GCP)
+- Experience with version control systems (Git)
+- Strong problem-solving and analytical skills
+
+Preferred Qualifications:
+- Experience with NLP (Natural Language Processing)
+- Knowledge of Docker and Kubernetes
+- Familiarity with CI/CD pipelines
+- Experience with data visualization libraries (D3.js, Plotly, or similar)
+- Bachelor's or Master's degree in Computer Science or related field
+- Experience with Agile/Scrum methodologies
+
+Tech Stack:
+- Frontend: React, TypeScript, Tailwind CSS
+- Backend: Python, FastAPI, Node.js
+- AI/ML: scikit-learn, TensorFlow, Hugging Face
+- Database: PostgreSQL, Redis, MongoDB
+- Cloud: AWS (Lambda, S3, EC2)
+- Tools: Docker, GitHub Actions, Jest, Pytest
+
+What We Offer:
+- Competitive salary and equity package
+- Remote-friendly work environment
+- Professional development opportunities
+- Health and wellness benefits
+- Collaborative and innovative team culture

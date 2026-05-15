@@ -1,0 +1,82 @@
+DAVID KIM
+Backend Engineer | DevOps Specialist
+david.kim@email.com | (555) 321-7890
+GitHub: github.com/davidkim | Blog: davidkim.tech
+
+PROFESSIONAL SUMMARY
+Backend Engineer with 8 years of experience in building scalable server-side applications and managing 
+cloud infrastructure. Expert in Python, microservices, and DevOps practices. Strong focus on API design, 
+database optimization, and system architecture. Limited frontend experience.
+
+TECHNICAL SKILLS
+Backend Languages: Python, Go, Java, C++
+Frameworks: FastAPI, Django, Flask, Spring Boot
+Databases: PostgreSQL, MySQL, Redis, Cassandra, DynamoDB
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, RDS, CloudFormation), Azure, Terraform
+DevOps: Docker, Kubernetes, Jenkins, GitHub Actions, GitLab CI/CD
+Messaging: RabbitMQ, Kafka, SQS
+Monitoring: Prometheus, Grafana, ELK Stack, CloudWatch
+API: REST, GraphQL, gRPC
+Other: Microservices, System Design, Performance Optimization
+
+WORK HISTORY
+
+Senior Backend Engineer | CloudScale Systems | San Jose, CA | 2020 - Present
+• Architect and develop microservices using Python FastAPI and Go
+• Design and optimize PostgreSQL databases handling 100M+ records
+• Build serverless applications using AWS Lambda and API Gateway
+• Implement CI/CD pipelines reducing deployment time by 70%
+• Lead migration from monolith to microservices architecture
+• Mentor backend team of 6 engineers
+• On-call rotation for production systems (99.99% uptime)
+
+Backend Engineer | Enterprise Solutions Inc | Austin, TX | 2017 - 2020
+• Developed RESTful APIs using Django and Django REST Framework
+• Optimized database queries improving response time by 50%
+• Implemented caching strategies using Redis
+• Built background job processing with Celery and RabbitMQ
+• Designed and documented API specifications
+• Worked closely with frontend team for API integration
+
+DevOps Engineer | TechOps Co | Remote | 2015 - 2017
+• Managed AWS infrastructure using Terraform and CloudFormation
+• Built and maintained Docker containers and Kubernetes clusters
+• Implemented monitoring and alerting with Prometheus and Grafana
+• Automated deployment processes using Jenkins and Ansible
+• Reduced infrastructure costs by 35% through optimization
+
+Software Engineer | DataSystems Ltd | Seattle, WA | 2013 - 2015
+• Developed Java-based backend services for enterprise applications
+• Worked with Spring Boot and Hibernate
+• Designed SQL database schemas and stored procedures
+• Participated in code reviews and system design discussions
+
+EDUCATION
+
+Master of Science in Computer Science | Georgia Tech | 2013
+• Specialization: Distributed Systems and Cloud Computing
+
+Bachelor of Science in Software Engineering | UC San Diego | 2011
+• GPA: 3.7/4.0
+
+PROJECTS & ACHIEVEMENTS
+
+High-Performance API Gateway
+• Built API gateway handling 50K requests/second using FastAPI and asyncio
+• Implemented rate limiting, authentication, and request routing
+• Deployed on Kubernetes with auto-scaling
+
+Microservices E-commerce Platform
+• Designed 15+ microservices architecture using Python and Go
+• Used PostgreSQL, Redis, and Kafka for data management
+• Achieved 99.95% uptime over 2 years
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Professional
+• AWS Certified DevOps Engineer - Professional
+• Certified Kubernetes Administrator (CKA)
+• Docker Certified Associate
+
+LIMITATIONS
+Frontend development not a core strength (basic HTML/CSS knowledge, no React/Vue/Angular experience).
+No machine learning or AI background. Strong on backend, infrastructure, and scalability.

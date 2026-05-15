@@ -1,0 +1,84 @@
+ALEX THOMPSON
+Frontend Developer
+alex.thompson@email.com | (555) 789-0123
+Portfolio: alexthompson.io | Twitter: @alexdevs
+
+BIO
+Creative Frontend Developer with 5 years of experience building beautiful, responsive web applications. 
+Expert in React, TypeScript, and modern CSS. Passionate about UI/UX design and user experience. 
+Limited backend experience but eager to expand full-stack skills.
+
+CORE SKILLS
+Frontend: React, TypeScript, JavaScript (ES6+), HTML5, CSS3
+Styling: Tailwind CSS, Styled Components, SASS/SCSS, Material-UI, Bootstrap
+State Management: Redux, Context API, Zustand, Recoil
+Testing: Jest, React Testing Library, Cypress, Enzyme
+Build Tools: Vite, Webpack, Babel, npm, yarn
+Design: Figma, Adobe XD, Sketch, Responsive Design, Mobile-First
+Version Control: Git, GitHub, GitLab
+Basic Backend: Node.js (basic), REST APIs (consumer only)
+
+PROFESSIONAL BACKGROUND
+
+Senior Frontend Developer | DesignTech Co | Seattle, WA | 2022 - Present
+• Lead frontend development for SaaS product with 50K+ active users
+• Built component library using React and TypeScript with Storybook
+• Implemented responsive designs with Tailwind CSS and custom animations
+• Optimized web performance achieving 95+ Lighthouse scores
+• Mentored 3 junior frontend developers
+• Collaborated with designers to implement pixel-perfect UI/UX
+
+Frontend Developer | Creative Digital | Portland, OR | 2020 - 2022
+• Developed interactive web applications using React and Redux
+• Created reusable component architecture improving development speed by 30%
+• Implemented accessibility features (WCAG 2.1 AA compliance)
+• Built real-time dashboards with data visualization using D3.js
+• Worked with REST APIs to fetch and display data
+• Participated in Agile sprints and design reviews
+
+UI Developer | StartupHub | San Francisco, CA | 2019 - 2020
+• Built landing pages and marketing sites using React and modern CSS
+• Converted Figma designs to responsive web components
+• Implemented form validation and client-side logic
+• Fixed cross-browser compatibility issues
+• Used Git for version control and collaboration
+
+EDUCATION
+
+Bachelor of Arts in Graphic Design | University of Washington | 2018
+• Minor in Computer Science
+• Graduated with Honors
+
+NOTABLE PROJECTS
+
+Component Library "UI-Kit Pro"
+• Created comprehensive React component library with TypeScript
+• Published to npm with 500+ weekly downloads
+• Full documentation and Storybook integration
+
+Personal Portfolio Website
+• Built with React, TypeScript, and Tailwind CSS
+• Showcases projects with smooth animations and transitions
+• Fully responsive and optimized for performance
+
+E-commerce Frontend
+• Developed shopping cart and checkout flow using React and Redux
+• Integrated with backend APIs for product data and payments
+• Mobile-first responsive design
+
+STRENGTHS
+✓ Expert-level React and TypeScript skills
+✓ Strong CSS and responsive design capabilities
+✓ Excellent UI/UX implementation
+✓ Fast learner and team player
+
+AREAS FOR GROWTH
+✗ Limited backend development experience (no Python, FastAPI, or Django)
+✗ No machine learning or AI/ML knowledge
+✗ Basic understanding of databases (never worked with PostgreSQL professionally)
+✗ No cloud platform experience (AWS, Azure, GCP)
+✗ No Docker or DevOps experience
+
+INTERESTS
+Open to learning backend technologies and expanding to full-stack development. 
+Particularly interested in learning Python and building complete applications.
